@@ -49,7 +49,7 @@
           "rows": [
             [
               "流体 ID / 通用标签",
-              "avera:healing_hot_spring / #c:healing_hot_spring（Forge 1.19.2 为 #forge:healing_hot_spring）"
+              "avera:healing_hot_spring / #c:healing_hot_spring（Forge 1.19.2 与 1.20.1 为 #forge:healing_hot_spring）"
             ],
             [
               "密度 / 粘度 / 温度",
@@ -73,7 +73,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "在默认双储罐配置的§<link;mhera:heated_chemical_reaction_pool#overview;加热化学反应池>中（低热档，无需流体罐扩展升级），输入 1,000 mB 机电纪元热水（mhera:hot_water）、2 份§<item;mhera:sulfur_dust>（#c:dusts/sulfur）与 1 份§<link;avera:divine_crystal_dust#overview;神能晶片粉>，以 112 FE/t（基础 48 FE/t 加低热 64 FE/t）运行 160 tick（总计 17,920 FE）即可产出 1,000 mB 治愈温泉水。"
+          "text": "在默认双储罐配置的§<link;mhera:heated_chemical_reaction_pool#overview;加热化学反应池>中（低热档，无需流体罐扩展升级），输入 1,000 mB 机电纪元热水（mhera:hot_water）、2 份§<item;mhera:sulfur_dust>（#c:dusts/sulfur，Forge 1.19.2 与 1.20.1 为 #forge:dusts/sulfur）与 1 份§<link;avera:divine_crystal_dust#overview;神能晶片粉>，以 112 FE/t（基础 48 FE/t 加低热 64 FE/t）运行 160 tick（总计 17,920 FE）即可产出 1,000 mB 治愈温泉水。"
         },
         {
           "type": "machine_recipe",
@@ -89,16 +89,11 @@
               "count": 1
             }
           ],
-          "outputs": [
-            {
-              "item": "avera:healing_hot_spring_cell",
-              "count": 1
-            }
-          ],
+          "outputs": [],
           "energy_per_tick": 112,
           "duration_ticks": 160,
-          "fluid_input": "1,000 mB",
-          "fluid_output": "1,000 mB",
+          "fluid_input": "1,000 mB mhera:hot_water",
+          "fluid_output": "1,000 mB avera:healing_hot_spring",
           "progress_style": "arrow",
           "energy_unit": "FE"
         }

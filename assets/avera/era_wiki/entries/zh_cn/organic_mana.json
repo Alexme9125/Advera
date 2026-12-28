@@ -48,7 +48,7 @@
           "rows": [
             [
               "流体 ID / 通用标签",
-              "avera:organic_mana / #c:organic_mana（Forge 1.19.2 为 #forge:organic_mana）"
+              "avera:organic_mana / #c:organic_mana（Forge 1.19.2 与 1.20.1 为 #forge:organic_mana）"
             ],
             [
               "密度 / 粘度 / 温度",

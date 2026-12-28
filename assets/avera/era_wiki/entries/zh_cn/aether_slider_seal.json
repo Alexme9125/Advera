@@ -21,7 +21,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "§<item;avera:aether_slider_seal>（最大堆叠 16）是天境（aether，适用于 1.19.2 与 1.21.1 版本）地牢首领滑行魔石的重战印记，仅在安装天境且对应首领可用时开放合成与召唤。"
+          "text": "§<item;avera:aether_slider_seal>（最大堆叠 16）是天境（aether，适用于 1.19.2、1.20.1 与 1.21.1 版本）地牢首领滑行魔石的重战印记，仅在安装天境且对应首领可用时开放合成与召唤。"
         },
         {
           "type": "table",

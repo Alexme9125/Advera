@@ -65,6 +65,31 @@
               "label": "Radiant Copper Solution Bucket"
             }
           ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Property",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Fluid ID and tag",
+              "avera:radiant_copper_solution / #c:radiant_copper_solution (#forge:radiant_copper_solution on Forge 1.19.2 and 1.20.1)"
+            ],
+            [
+              "Density / viscosity / temperature",
+              "1,500 kg/m³ / 2,000 / 320 K"
+            ],
+            [
+              "Light level / infinite source",
+              "Light level 7 / 2x2 infinite source disabled"
+            ],
+            [
+              "Containers",
+              "§<item;avera:radiant_copper_solution_cell> (1,000 mB, stack 64), §<item;avera:radiant_copper_solution_bucket> (1,000 mB, stack 1)"
+            ]
+          ]
         }
       ]
     },

@@ -21,7 +21,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The §<item;avera:aether_slider_seal> (stacks to 16) is a dungeon boss rematch item for The Aether (aether, supported on 1.19.2 and 1.21.1). Its recipe and summoning unlock whenever The Aether is loaded and the boss exists in that version."
+          "text": "The §<item;avera:aether_slider_seal> (stacks to 16) is a dungeon boss rematch item for The Aether (aether, supported on 1.19.2, 1.20.1, and 1.21.1). Its recipe and summoning unlock whenever The Aether is loaded and the boss exists in that version."
         },
         {
           "type": "table",
