@@ -39,11 +39,11 @@ Install [Machinera](https://github.com/Alexme9125/Machinera) (`mhera` 4.x) for y
 
 | Minecraft | Loader | Java | Artifact |
 | --- | --- | ---: | --- |
-| 1.19.2 | Forge 43.5.0 | 17 | `avera-forge-1.19.2-4.1.0.jar` |
-| 1.20.1 | Forge 47.4.28 | 17 | `avera-forge-1.20.1-4.1.0.jar` |
-| 1.21.1 | NeoForge 21.1.265 | 21 | `avera-neoforge-1.21.1-4.1.0.jar` |
-| 26.1.2 | NeoForge 26.1.2.128 | 25 | `avera-neoforge-26.1.2-4.1.0.jar` |
-| 26.2 | NeoForge 26.2.0.95 | 25 | `avera-neoforge-26.2-4.1.0.jar` |
+| 1.19.2 | Forge 43.5.0 | 17 | `avera-forge-1.19.2-4.2.0.jar` |
+| 1.20.1 | Forge 47.4.28 | 17 | `avera-forge-1.20.1-4.2.0.jar` |
+| 1.21.1 | NeoForge 21.1.265 | 21 | `avera-neoforge-1.21.1-4.2.0.jar` |
+| 26.1.2 | NeoForge 26.1.2.128 | 25 | `avera-neoforge-26.1.2-4.2.0.jar` |
+| 26.2 | NeoForge 26.2.0.95 | 25 | `avera-neoforge-26.2-4.2.0.jar` |
 
 All companion mods below are optional. Uninstalled mods and unfinished items are hidden automatically at runtime.
 
@@ -73,15 +73,15 @@ The repository uses a unified root Gradle 9.2.1 + ModDevGradle build covering `:
 
 - JDK 17 for Forge 1.19.2 and 1.20.1, JDK 21 for `:common` tests and NeoForge 1.21.1, and JDK 25 for NeoForge 26.1.2 and 26.2.
 - Python 3 with Pillow for multi-version datagen, asset and wiki checks, and release JAR audits.
-- [Machinera 4.1.0](https://github.com/Alexme9125/Machinera) JARs placed in the read-only sibling directory `../.mhera-libs/` (or configured via `-Pmhera_libs_dir=<path>` or `AVERA_MHERA_LIBS_DIR`).
+- [Machinera 4.2.0](https://github.com/Alexme9125/Machinera) JARs placed in the read-only sibling directory `../.mhera-libs/` (or configured via `-Pmhera_libs_dir=<path>` or `AVERA_MHERA_LIBS_DIR`).
 
 ```text
 ../.mhera-libs/
-├── mhera-forge-1.19.2-4.1.0.jar
-├── mhera-forge-1.20.1-4.1.0.jar
-├── mhera-neoforge-1.21.1-4.1.0.jar
-├── mhera-neoforge-26.1.2-4.1.0.jar
-└── mhera-neoforge-26.2-4.1.0.jar
+├── mhera-forge-1.19.2-4.2.0.jar
+├── mhera-forge-1.20.1-4.2.0.jar
+├── mhera-neoforge-1.21.1-4.2.0.jar
+├── mhera-neoforge-26.1.2-4.2.0.jar
+└── mhera-neoforge-26.2-4.2.0.jar
 ```
 
 ### Build and verification commands

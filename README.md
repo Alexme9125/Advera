@@ -35,11 +35,11 @@
 
 | Minecraft | 加载器 | Java | 构建产物 |
 | --- | --- | ---: | --- |
-| 1.19.2 | Forge 43.5.0 | 17 | `avera-forge-1.19.2-4.1.0.jar` |
-| 1.20.1 | Forge 47.4.28 | 17 | `avera-forge-1.20.1-4.1.0.jar` |
-| 1.21.1 | NeoForge 21.1.265 | 21 | `avera-neoforge-1.21.1-4.1.0.jar` |
-| 26.1.2 | NeoForge 26.1.2.128 | 25 | `avera-neoforge-26.1.2-4.1.0.jar` |
-| 26.2 | NeoForge 26.2.0.95 | 25 | `avera-neoforge-26.2-4.1.0.jar` |
+| 1.19.2 | Forge 43.5.0 | 17 | `avera-forge-1.19.2-4.2.0.jar` |
+| 1.20.1 | Forge 47.4.28 | 17 | `avera-forge-1.20.1-4.2.0.jar` |
+| 1.21.1 | NeoForge 21.1.265 | 21 | `avera-neoforge-1.21.1-4.2.0.jar` |
+| 26.1.2 | NeoForge 26.1.2.128 | 25 | `avera-neoforge-26.1.2-4.2.0.jar` |
+| 26.2 | NeoForge 26.2.0.95 | 25 | `avera-neoforge-26.2-4.2.0.jar` |
 
 下列联动模组均为按需选装，未安装的模组与对应版本未实装物品会自动隐藏。
 
@@ -69,15 +69,15 @@
 
 - JDK：Forge 1.19.2 与 1.20.1 使用 JDK 17，公共核心单测与 NeoForge 1.21.1 使用 JDK 21，NeoForge 26.1.2 与 26.2 使用 JDK 25。
 - Python 3（含 Pillow）：用于多版本数据包生成、美术与百科对称性校验以及发行 JAR 静态审计。
-- 机电纪元编译依赖：将 [Machinera 4.1.0](https://github.com/Alexme9125/Machinera) 的五个平台 JAR 放入仓外只读目录 `../.mhera-libs/`（也可通过 `-Pmhera_libs_dir=<路径>` 或环境变量 `AVERA_MHERA_LIBS_DIR` 指定）。
+- 机电纪元编译依赖：将 [Machinera 4.2.0](https://github.com/Alexme9125/Machinera) 的五个平台 JAR 放入仓外只读目录 `../.mhera-libs/`（也可通过 `-Pmhera_libs_dir=<路径>` 或环境变量 `AVERA_MHERA_LIBS_DIR` 指定）。
 
 ```text
 ../.mhera-libs/
-├── mhera-forge-1.19.2-4.1.0.jar
-├── mhera-forge-1.20.1-4.1.0.jar
-├── mhera-neoforge-1.21.1-4.1.0.jar
-├── mhera-neoforge-26.1.2-4.1.0.jar
-└── mhera-neoforge-26.2-4.1.0.jar
+├── mhera-forge-1.19.2-4.2.0.jar
+├── mhera-forge-1.20.1-4.2.0.jar
+├── mhera-neoforge-1.21.1-4.2.0.jar
+├── mhera-neoforge-26.1.2-4.2.0.jar
+└── mhera-neoforge-26.2-4.2.0.jar
 ```
 
 ### 构建与校验命令

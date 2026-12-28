@@ -22,9 +22,9 @@ permissions:
   contents: read
 
 env:
-  MOD_VERSION: "4.1.0"
-  MHERA_VERSION: "4.1.0"
-  MHERA_REF: 031102478655f3d129e9f80f0e6c223105c76c2e
+  MOD_VERSION: "4.2.0"
+  MHERA_VERSION: "4.2.0"
+  MHERA_REF: ebae45e3e11131c665e2d2e0cc96ab0e747dd2f9
 
 jobs:
   audit:
