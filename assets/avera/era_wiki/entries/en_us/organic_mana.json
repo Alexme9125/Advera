@@ -23,7 +23,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Organic Mana Fluid (avera:organic_mana) is Advera's emerald-green (0xFF38D478) base mana fluid. Placed in the world, it emits light level 7 and cannot form a 2x2 infinite source."
+          "text": "Organic Mana Fluid (avera:organic_mana) is Advera's emerald-green base mana fluid. Placed in the world, it emits light level 7 and cannot form a 2x2 infinite source."
         },
         {
           "type": "item_showcase",
@@ -48,7 +48,7 @@
           "rows": [
             [
               "Fluid ID and tag",
-              "avera:organic_mana / #c:organic_mana (#forge:organic_mana on 1.19.2)"
+              "avera:organic_mana / #c:organic_mana (#forge:organic_mana on Forge 1.19.2 and 1.20.1)"
             ],
             [
               "Density / viscosity / temperature",

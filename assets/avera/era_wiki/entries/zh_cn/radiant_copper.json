@@ -65,6 +65,31 @@
               "label": "曜铜溶液桶"
             }
           ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "属性项",
+            "参数值"
+          ],
+          "rows": [
+            [
+              "流体 ID / 通用标签",
+              "avera:radiant_copper_solution / #c:radiant_copper_solution（Forge 1.19.2 与 1.20.1 为 #forge:radiant_copper_solution）"
+            ],
+            [
+              "密度 / 粘度 / 温度",
+              "1,500 kg/m³ / 2,000 / 320 K"
+            ],
+            [
+              "方块亮度 / 无限水源",
+              "光照等级 7 / 禁止 2×2 无限水"
+            ],
+            [
+              "对应单元与桶",
+              "§<item;avera:radiant_copper_solution_cell>（1,000 mB，堆叠 64）、§<item;avera:radiant_copper_solution_bucket>（1,000 mB，堆叠 1）"
+            ]
+          ]
         }
       ]
     },

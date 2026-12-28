@@ -48,7 +48,7 @@
           "rows": [
             [
               "流体 ID / 通用标签",
-              "avera:unstable_mana / #c:unstable_mana（Forge 1.19.2 为 #forge:unstable_mana）"
+              "avera:unstable_mana / #c:unstable_mana（Forge 1.19.2 与 1.20.1 为 #forge:unstable_mana）"
             ],
             [
               "密度 / 粘度 / 温度",
@@ -78,30 +78,12 @@
           "type": "machine_recipe",
           "machine": "mhera:chemical_reaction_pool",
           "machine_name": "化学反应池（需流体罐扩展升级）",
-          "inputs": [
-            {
-              "item": "avera:inorganic_mana_cell",
-              "count": 1
-            },
-            {
-              "item": "avera:organic_mana_cell",
-              "count": 1
-            },
-            {
-              "item": "mhera:lava_cell",
-              "count": 1
-            }
-          ],
-          "outputs": [
-            {
-              "item": "avera:unstable_mana_cell",
-              "count": 1
-            }
-          ],
+          "inputs": [],
+          "outputs": [],
           "energy_per_tick": 64,
           "duration_ticks": 160,
-          "fluid_input": "各 500 mB",
-          "fluid_output": "1,000 mB",
+          "fluid_input": "500 mB avera:inorganic_mana + 500 mB avera:organic_mana + 500 mB minecraft:lava",
+          "fluid_output": "1,000 mB avera:unstable_mana",
           "progress_style": "arrow",
           "energy_unit": "FE"
         }

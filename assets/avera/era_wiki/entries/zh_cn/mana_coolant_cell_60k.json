@@ -53,7 +53,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "将§<link;avera:mana_caster#overview;熔铸机>的模具格留空，同时通入 4,000 mB §<link;avera:healing_hot_spring#overview;治愈温泉水>与 2,000 mB §<link;avera:inorganic_mana#overview;无机魔力流体>，配以 6 块锡板、2 块铜板与 2 个热导体即可直接铸造封装。"
+          "text": "将§<link;avera:mana_caster#overview;熔铸机>的模具格留空，同时通入 4,000 mB §<link;avera:healing_hot_spring#overview;治愈温泉水>与 2,000 mB §<link;avera:inorganic_mana#overview;无机魔力流体>，配以 6 块锡板、2 块铜板与 2 个热传导器即可直接铸造封装。"
         },
         {
           "type": "machine_recipe",

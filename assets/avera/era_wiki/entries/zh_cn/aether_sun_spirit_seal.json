@@ -21,7 +21,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "§<item;avera:aether_sun_spirit_seal>（最大堆叠 16）是天境（aether，适用于 1.19.2 与 1.21.1 版本）地牢首领烈阳巨灵的重战物品，安装天境且对应首领可用时即可合成并召唤。"
+          "text": "§<item;avera:aether_sun_spirit_seal>（最大堆叠 16）是天境（aether，适用于 1.19.2、1.20.1 与 1.21.1 版本）地牢首领烈阳巨灵的重战物品，安装天境且对应首领可用时即可合成并召唤。"
         },
         {
           "type": "table",
@@ -40,7 +40,7 @@
             ],
             [
               "固体原料",
-              "附魔重力晶（aether:enchanted_gravitite）×2 + §<item;mhera:heat_conductor> ×4 + §<item;mhera:energy_crystal> ×1"
+              "神炼重力晶块（aether:enchanted_gravitite）×2 + §<item;mhera:heat_conductor> ×4 + §<item;mhera:energy_crystal> ×1"
             ],
             [
               "魔力流体消耗",

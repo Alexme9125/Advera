@@ -23,7 +23,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Inorganic Mana Fluid (avera:inorganic_mana) is one of Advera's two primary mana fluids. Tinted cyan-blue (0xFF58C4E8), it emits light level 7 in the world and cannot form a 2x2 infinite source."
+          "text": "Inorganic Mana Fluid (avera:inorganic_mana) is one of Advera's two primary mana fluids. Tinted cyan-blue, it emits light level 7 in the world and cannot form a 2x2 infinite source."
         },
         {
           "type": "item_showcase",
@@ -48,7 +48,7 @@
           "rows": [
             [
               "Fluid ID and tag",
-              "avera:inorganic_mana / #c:inorganic_mana (#forge:inorganic_mana on 1.19.2)"
+              "avera:inorganic_mana / #c:inorganic_mana (#forge:inorganic_mana on Forge 1.19.2 and 1.20.1)"
             ],
             [
               "Density / viscosity / temperature",

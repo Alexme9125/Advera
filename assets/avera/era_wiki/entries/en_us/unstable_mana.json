@@ -23,7 +23,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Unstable Mana Fluid (avera:unstable_mana) is a dark magenta (0xFFD4388C) derivative fluid synthesized in Machinera's §<link;mhera:chemical_reaction_pool#overview;Chemical Reaction Pool>. It emits light level 10 and cannot form a 2x2 infinite source."
+          "text": "Unstable Mana Fluid (avera:unstable_mana) is a dark magenta derivative fluid synthesized in Machinera's §<link;mhera:chemical_reaction_pool#overview;Chemical Reaction Pool>. It emits light level 10 and cannot form a 2x2 infinite source."
         },
         {
           "type": "item_showcase",
@@ -48,7 +48,7 @@
           "rows": [
             [
               "Fluid ID and tag",
-              "avera:unstable_mana / #c:unstable_mana (#forge:unstable_mana on 1.19.2)"
+              "avera:unstable_mana / #c:unstable_mana (#forge:unstable_mana on Forge 1.19.2 and 1.20.1)"
             ],
             [
               "Density / viscosity / temperature",
@@ -78,30 +78,12 @@
           "type": "machine_recipe",
           "machine": "mhera:chemical_reaction_pool",
           "machine_name": "Chemical Reaction Pool (Fluid Tank Expansion Upgrade)",
-          "inputs": [
-            {
-              "item": "avera:inorganic_mana_cell",
-              "count": 1
-            },
-            {
-              "item": "avera:organic_mana_cell",
-              "count": 1
-            },
-            {
-              "item": "mhera:lava_cell",
-              "count": 1
-            }
-          ],
-          "outputs": [
-            {
-              "item": "avera:unstable_mana_cell",
-              "count": 1
-            }
-          ],
+          "inputs": [],
+          "outputs": [],
           "energy_per_tick": 64,
           "duration_ticks": 160,
-          "fluid_input": "500 mB each",
-          "fluid_output": "1,000 mB",
+          "fluid_input": "500 mB avera:inorganic_mana + 500 mB avera:organic_mana + 500 mB minecraft:lava",
+          "fluid_output": "1,000 mB avera:unstable_mana",
           "progress_style": "arrow",
           "energy_unit": "FE"
         }
