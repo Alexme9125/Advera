@@ -45,8 +45,10 @@
 | `assets/avera/era_wiki/entries/en_us/mana_quencher.json` | new | Advera 项目 | CC BY-SA 4.0 | Original Advera bilingual Wikiera encyclopedia JSON | 2026-12-04 |
 | `assets/avera/era_wiki/entries/en_us/mold_press.json` | new | Advera 项目 | CC BY-SA 4.0 | Original Advera bilingual Wikiera encyclopedia JSON | 2026-12-04 |
 | `assets/avera/era_wiki/entries/en_us/organic_mana.json` | new | Advera 项目 | CC BY-SA 4.0 | Original Advera bilingual Wikiera encyclopedia JSON | 2026-12-04 |
+| `assets/avera/era_wiki/entries/en_us/radiant_armor.json` | new | Advera 项目 | CC BY-SA 4.0 | Original Advera bilingual Wikiera encyclopedia JSON | 2026-12-28 |
 | `assets/avera/era_wiki/entries/en_us/radiant_copper.json` | new | Advera 项目 | CC BY-SA 4.0 | Original Advera bilingual Wikiera encyclopedia JSON | 2026-12-24 |
 | `assets/avera/era_wiki/entries/en_us/radiant_gear.json` | new | Advera 项目 | CC BY-SA 4.0 | Original Advera bilingual Wikiera encyclopedia JSON | 2026-12-24 |
+| `assets/avera/era_wiki/entries/en_us/radiant_tools.json` | new | Advera 项目 | CC BY-SA 4.0 | Original Advera bilingual Wikiera encyclopedia JSON | 2026-12-28 |
 | `assets/avera/era_wiki/entries/en_us/solar_mana_converter.json` | new | Advera 项目 | CC BY-SA 4.0 | Original Advera bilingual Wikiera encyclopedia JSON | 2026-12-04 |
 | `assets/avera/era_wiki/entries/en_us/tf_alpha_yeti_seal.json` | new | Advera 项目 | CC BY-SA 4.0 | Original Advera bilingual Wikiera encyclopedia JSON | 2026-12-04 |
 | `assets/avera/era_wiki/entries/en_us/tf_hydra_seal.json` | new | Advera 项目 | CC BY-SA 4.0 | Original Advera bilingual Wikiera encyclopedia JSON | 2026-12-04 |
@@ -85,8 +87,10 @@
 | `assets/avera/era_wiki/entries/zh_cn/mana_quencher.json` | new | Advera 项目 | CC BY-SA 4.0 | Original Advera bilingual Wikiera encyclopedia JSON | 2026-12-04 |
 | `assets/avera/era_wiki/entries/zh_cn/mold_press.json` | new | Advera 项目 | CC BY-SA 4.0 | Original Advera bilingual Wikiera encyclopedia JSON | 2026-12-04 |
 | `assets/avera/era_wiki/entries/zh_cn/organic_mana.json` | new | Advera 项目 | CC BY-SA 4.0 | Original Advera bilingual Wikiera encyclopedia JSON | 2026-12-04 |
+| `assets/avera/era_wiki/entries/zh_cn/radiant_armor.json` | new | Advera 项目 | CC BY-SA 4.0 | Original Advera bilingual Wikiera encyclopedia JSON | 2026-12-28 |
 | `assets/avera/era_wiki/entries/zh_cn/radiant_copper.json` | new | Advera 项目 | CC BY-SA 4.0 | Original Advera bilingual Wikiera encyclopedia JSON | 2026-12-24 |
 | `assets/avera/era_wiki/entries/zh_cn/radiant_gear.json` | new | Advera 项目 | CC BY-SA 4.0 | Original Advera bilingual Wikiera encyclopedia JSON | 2026-12-24 |
+| `assets/avera/era_wiki/entries/zh_cn/radiant_tools.json` | new | Advera 项目 | CC BY-SA 4.0 | Original Advera bilingual Wikiera encyclopedia JSON | 2026-12-28 |
 | `assets/avera/era_wiki/entries/zh_cn/solar_mana_converter.json` | new | Advera 项目 | CC BY-SA 4.0 | Original Advera bilingual Wikiera encyclopedia JSON | 2026-12-04 |
 | `assets/avera/era_wiki/entries/zh_cn/tf_alpha_yeti_seal.json` | new | Advera 项目 | CC BY-SA 4.0 | Original Advera bilingual Wikiera encyclopedia JSON | 2026-12-04 |
 | `assets/avera/era_wiki/entries/zh_cn/tf_hydra_seal.json` | new | Advera 项目 | CC BY-SA 4.0 | Original Advera bilingual Wikiera encyclopedia JSON | 2026-12-04 |

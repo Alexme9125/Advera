@@ -1,0 +1,87 @@
+{
+  "id": "radiant_tools",
+  "category": "equipment",
+  "order": 21,
+  "title": "曜铜剑与工具",
+  "summary": "用曜铜锭升级下界合金剑或工具，保留基础攻击伤害，缩短攻击间隔。",
+  "icon": "avera:radiant_copper_sword",
+  "tags": [
+    "曜铜剑",
+    "曜铜镐",
+    "曜铜斧",
+    "曜铜锹",
+    "曜铜锄",
+    "曜铜矛",
+    "攻击速度",
+    "剑气"
+  ],
+  "item_bindings": [
+    "avera:radiant_copper_sword",
+    "avera:radiant_copper_pickaxe",
+    "avera:radiant_copper_axe",
+    "avera:radiant_copper_shovel",
+    "avera:radiant_copper_hoe",
+    "avera:radiant_copper_spear"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "升级与耐久",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "把下界合金剑或工具放在§<link;avera:radiant_gear#overview;锻造台>上，加入 1 枚§<link;avera:radiant_copper#ingot;曜铜锭>即可升级。曜铜剑和四种工具的耐久上限均为 3,048，附魔能力为 24。工具的挖掘速度为 12，能采集的方块与下界合金工具相同。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "主手装备",
+            "攻击速度（次/秒）"
+          ],
+          "rows": [
+            [
+              "曜铜剑",
+              "2.0"
+            ],
+            [
+              "曜铜镐",
+              "1.5"
+            ],
+            [
+              "曜铜斧",
+              "1.3"
+            ],
+            [
+              "曜铜锹",
+              "1.3"
+            ],
+            [
+              "曜铜锄",
+              "4.4"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spear",
+      "title": "曜铜矛",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "在 26.1.2 和 26.2 中，下界合金矛也能用 1 枚曜铜锭升级。矛和§<link;avera:radiant_gear#special;三叉戟>的升级用量不同。"
+        }
+      ]
+    },
+    {
+      "id": "waves",
+      "title": "战斗扩展中的剑气",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "另装史诗战斗和冒险纪元：战斗扩展后，曜铜剑普攻可以发出剑气。剑气最远飞行 12 格，造成 4 点法术伤害。装备战斗扩展的「折光」后，潜行时的地面普攻还能让剑气在墙面反弹一次。"
+        }
+      ]
+    }
+  ]
+}

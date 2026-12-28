@@ -431,12 +431,12 @@ class Verifier:
         self.stats["wiki_entries_zh"] = len(zh_files)
         self.stats["wiki_entries_en"] = len(en_files)
 
-        if len(zh_files) != 40 or set(zh_files.keys()) != set(en_files.keys()):
-            self.fail(f"Wikiera entries must be 40 symmetric zh_cn/en_us pairs; got zh={len(zh_files)}, en={len(en_files)}")
+        if len(zh_files) != 42 or set(zh_files.keys()) != set(en_files.keys()):
+            self.fail(f"Wikiera entries must be 42 symmetric zh_cn/en_us pairs; got zh={len(zh_files)}, en={len(en_files)}")
             return
 
         valid_anchors: Set[str] = set()
-        entry_bound_items: Set[str] = set()
+        entry_bound_items: Dict[str, str] = {}
         link_re = re.compile(r"§<link;([^;>]+);[^>]+>")
 
         for eid in sorted(zh_files.keys()):
@@ -459,7 +459,11 @@ class Verifier:
                 self.fail(f"Wikiera entry {eid} order/icon asymmetric between zh_cn and en_us")
             if zd.get("item_bindings") != ed.get("item_bindings"):
                 self.fail(f"Wikiera entry {eid} item_bindings asymmetric between zh_cn and en_us")
-            entry_bound_items.update(zd.get("item_bindings", []))
+            # Wikiera indexes the entry list itself. The book's anchor must name that same entry.
+            for item in zd.get("item_bindings", []):
+                if item in entry_bound_items:
+                    self.fail(f"Wikiera duplicate binding for {item}: {entry_bound_items[item]} and {eid}")
+                entry_bound_items[item] = f"avera:{eid}"
 
             z_secs = [s["id"] for s in zd.get("sections", [])]
             e_secs = [s["id"] for s in ed.get("sections", [])]
@@ -503,6 +507,8 @@ class Verifier:
                 self.fail(f"book.json item_bindings target invalid anchor: {item_id} -> {book_bindings[item_id]}")
             if item_id not in entry_bound_items:
                 self.fail(f"Wikiera entries item_bindings missing: {item_id}")
+            elif book_bindings.get(item_id, "").partition("#")[0] != entry_bound_items[item_id]:
+                self.fail(f"Wikiera book and entry disagree on binding for {item_id}")
 
     def verify_target_datagen(self, target: str, out_dir: Path, mhera_ids: Set[str]) -> None:
         cfg = TargetConfig(target)

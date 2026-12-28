@@ -2,14 +2,18 @@
   "id": "radiant_copper",
   "category": "equipment",
   "order": 10,
-  "title": "曜铜",
+  "title": "曜铜锭与曜铜溶液",
   "summary": "每锭曜铜需要两批曜铜溶液和一块下界合金碎片。",
   "icon": "avera:radiant_copper_ingot",
   "tags": [
     "曜铜",
     "硫酸",
     "铜块",
-    "下界合金碎片"
+    "下界合金碎片",
+    "曜铜溶液单元",
+    "曜铜溶液桶",
+    "曜铜锭",
+    "曜铜溶液"
   ],
   "item_bindings": [
     "avera:radiant_copper_solution",
@@ -24,21 +28,76 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "在加热化学反应池中放入 1 个普通铜块，注入 200 mB 硫酸和 200 mB §<link;avera:unstable_mana#overview;不稳定魔力流体>。以中热反应 8 秒，得到 100 mB 曜铜溶液。"
+          "text": "在§<link;mhera:heated_chemical_reaction_pool#overview;加热化学反应池>中放入 1 个普通铜块，注入 200 mB 硫酸和 200 mB §<link;avera:unstable_mana#overview;不稳定魔力流体>。以中热反应 8 秒，得到 100 mB 曜铜溶液。"
         },
         {
           "type": "paragraph",
           "text": "切制、氧化或涂蜡的铜块都不能用于这道反应。"
+        },
+        {
+          "type": "machine_recipe",
+          "machine": "mhera:heated_chemical_reaction_pool",
+          "machine_name": "加热化学反应池（中热）",
+          "inputs": [
+            {
+              "item": "minecraft:copper_block",
+              "count": 1
+            }
+          ],
+          "outputs": [],
+          "energy_unit": "FE",
+          "energy_per_tick": 224,
+          "duration_ticks": 160,
+          "fluid_input": "200 mB mhera:sulfuric_acid + 200 mB avera:unstable_mana",
+          "fluid_output": "100 mB avera:radiant_copper_solution",
+          "progress_style": "arrow"
+        },
+        {
+          "type": "item_showcase",
+          "title": "盛装曜铜溶液",
+          "items": [
+            {
+              "item": "avera:radiant_copper_solution_cell",
+              "label": "曜铜溶液单元"
+            },
+            {
+              "item": "avera:radiant_copper_solution_bucket",
+              "label": "曜铜溶液桶"
+            }
+          ]
         }
       ]
     },
     {
       "id": "ingot",
-      "title": "制锭",
+      "title": "精炼曜铜锭",
       "blocks": [
         {
           "type": "paragraph",
           "text": "将 200 mB 曜铜溶液和 1 块下界合金碎片放入普通化学反应池，8 秒后得到 1 枚曜铜锭。曜铜锭可用于§<link;avera:radiant_gear#overview;升级装备>，也可以磨成§<link;avera:copper_brewing#overview;曜铜粉>。"
+        },
+        {
+          "type": "machine_recipe",
+          "machine": "mhera:chemical_reaction_pool",
+          "machine_name": "化学反应池",
+          "inputs": [
+            {
+              "item": "minecraft:netherite_scrap",
+              "count": 1
+            }
+          ],
+          "outputs": [
+            {
+              "item": "avera:radiant_copper_ingot",
+              "count": 1
+            }
+          ],
+          "energy_unit": "FE",
+          "energy_per_tick": 64,
+          "duration_ticks": 160,
+          "fluid_input": "200 mB avera:radiant_copper_solution",
+          "fluid_output": "",
+          "progress_style": "arrow"
         }
       ]
     }

@@ -1,0 +1,86 @@
+{
+  "id": "radiant_armor",
+  "category": "equipment",
+  "order": 22,
+  "title": "曜铜盔甲与手套",
+  "summary": "穿齐四件曜铜盔甲，受到伤害时会使攻击者虚弱 5 秒。",
+  "icon": "avera:radiant_copper_helmet",
+  "tags": [
+    "曜铜头盔",
+    "曜铜胸甲",
+    "曜铜护腿",
+    "曜铜靴子",
+    "曜铜手套",
+    "曜铜马铠",
+    "曜铜鹦鹉螺铠",
+    "虚弱",
+    "天境"
+  ],
+  "item_bindings": [
+    "avera:radiant_copper_helmet",
+    "avera:radiant_copper_chestplate",
+    "avera:radiant_copper_leggings",
+    "avera:radiant_copper_boots",
+    "avera:radiant_copper_gloves",
+    "avera:radiant_copper_horse_armor",
+    "avera:radiant_copper_nautilus_armor"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "全套效果",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "在§<link;avera:radiant_gear#overview;锻造台>上用 1 枚§<link;avera:radiant_copper#ingot;曜铜锭>升级一件下界合金盔甲。升级后耐久和附魔能力提高，护甲值、护甲韧性与击退抗性不变。"
+        },
+        {
+          "type": "item_showcase",
+          "title": "套装所需的四件盔甲",
+          "items": [
+            {
+              "item": "avera:radiant_copper_helmet",
+              "label": "曜铜头盔"
+            },
+            {
+              "item": "avera:radiant_copper_chestplate",
+              "label": "曜铜胸甲"
+            },
+            {
+              "item": "avera:radiant_copper_leggings",
+              "label": "曜铜护腿"
+            },
+            {
+              "item": "avera:radiant_copper_boots",
+              "label": "曜铜靴子"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "四件都穿上后，攻击者对你造成伤害就会获得 5 秒虚弱 I。触发效果无需佩戴手套。"
+        }
+      ]
+    },
+    {
+      "id": "gloves",
+      "title": "天境手套",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "安装提供下界合金手套的天境版本后，可用 1 枚曜铜锭将其升级为曜铜手套。手套有 3,048 点耐久，仍佩戴在天境的手套槽。"
+        }
+      ]
+    },
+    {
+      "id": "mounts",
+      "title": "坐骑护甲",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "在 26.1.2 和 26.2 中，用 1 枚曜铜锭升级下界合金马铠或下界合金鹦鹉螺铠，分别得到曜铜马铠或曜铜鹦鹉螺铠。"
+        }
+      ]
+    }
+  ]
+}
