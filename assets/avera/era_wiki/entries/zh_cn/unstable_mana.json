@@ -3,7 +3,7 @@
   "category": "fluids",
   "order": 30,
   "title": "不稳定魔力流体",
-  "summary": "高温电浆流体，由无机魔力、有机魔力与熔岩在化学反应池合成，专供魔力炸药机与魔力升级台使用。",
+  "summary": "无机魔力流体与有机魔力流体加入熔岩后，在化学反应池中生成不稳定魔力流体，可用于制造炸弹、升级附魔和制备曜铜溶液。",
   "icon": "avera:unstable_mana_cell",
   "tags": [
     "不稳定魔力流体",
@@ -77,7 +77,7 @@
         {
           "type": "machine_recipe",
           "machine": "mhera:chemical_reaction_pool",
-          "machine_name": "化学反应池：合成不稳定魔力流体（需流体罐扩展升级）",
+          "machine_name": "化学反应池（需流体罐扩展升级）",
           "inputs": [
             {
               "item": "avera:inorganic_mana_cell",
@@ -95,12 +95,12 @@
           "outputs": [
             {
               "item": "avera:unstable_mana_cell",
-              "count": 2
+              "count": 1
             }
           ],
           "energy_per_tick": 64,
           "duration_ticks": 160,
-          "fluid_input": "500×3 mB",
+          "fluid_input": "各 500 mB",
           "fluid_output": "1,000 mB",
           "progress_style": "arrow",
           "energy_unit": "FE"
@@ -116,7 +116,8 @@
           "items": [
             "任何生物踏入世界中的不稳定魔力流体方块后，每 20 tick 会受到 2.0 点无视护甲且无击退的法术灼伤（avera:unstable_mana_burn）。穿戴完整防化套或纳米套可将灼伤减半（每 20 tick 受到 1.0 点），穿戴完整量子套（含同生态兼容太阳能头盔）则完全免疫。",
             "§<link;avera:mana_fluid_generator#overview;魔力流体发电机>无法燃烧不稳定魔力流体，也不会接收这种流体。",
-            "它可用于供给§<link;avera:mana_bomb_maker#overview;魔力炸药机>（每 10 mB 凝结 1 颗炸弹）与§<link;avera:mana_enchantment_upgrader#overview;魔力升级台>（提升装备和附魔书的常规附魔等级），也可装入机电纪元§<link;mhera:chemical_sprayer#overview;化学喷射器>喷射法伤喷雾。"
+            "它可用于供给§<link;avera:mana_bomb_maker#overview;魔力炸药机>（每 10 mB 凝结 1 颗炸弹）与§<link;avera:mana_enchantment_upgrader#overview;魔力升级台>（提升装备和附魔书的常规附魔等级），也可装入机电纪元§<link;mhera:chemical_sprayer#overview;化学喷射器>喷射法伤喷雾。",
+            "每批§<link;avera:radiant_copper#overview;曜铜溶液>消耗 200 mB 不稳定魔力流体。精炼 1 枚曜铜锭需要两批。"
           ]
         }
       ]

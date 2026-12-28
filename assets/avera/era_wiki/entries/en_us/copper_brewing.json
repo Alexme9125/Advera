@@ -2,7 +2,7 @@
   "id": "copper_brewing",
   "category": "equipment",
   "order": 30,
-  "title": "Radiant Copper Brewing",
+  "title": "Radiant copper dust and brewing",
   "summary": "Brew either powder with awkward potions in a brewing stand.",
   "icon": "avera:ominous_powder",
   "tags": [
@@ -18,11 +18,11 @@
   "sections": [
     {
       "id": "overview",
-      "title": "Potion of Defense",
+      "title": "Radiant Copper Dust for Potions of Defense",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Grind one §<link;avera:radiant_copper#ingot;ingot> into one dust in a Macerator. Brew the dust into awkward potions to make Potions of Defense, which grant Resistance I."
+          "text": "A Macerator turns one §<link;avera:radiant_copper#ingot;ingot> into one unit of Radiant Copper Dust. Brew it with an awkward potion to make a Potion of Defense, which grants Resistance I."
         }
       ]
     },
@@ -33,6 +33,37 @@
         {
           "type": "paragraph",
           "text": "Combine one Radiant Copper Dust, one Organic Toxic Powder, one fermented spider eye and 200 mB of sodium hydroxide solution in a standard Chemical Reaction Pool. It yields one Ominous Powder and 200 mB of water. Brew the powder into awkward potions to give them Bad Omen I."
+        },
+        {
+          "type": "machine_recipe",
+          "machine": "mhera:chemical_reaction_pool",
+          "machine_name": "Chemical Reaction Pool",
+          "inputs": [
+            {
+              "item": "avera:radiant_copper_dust",
+              "count": 1
+            },
+            {
+              "item": "mhera:organic_toxic_powder",
+              "count": 1
+            },
+            {
+              "item": "minecraft:fermented_spider_eye",
+              "count": 1
+            }
+          ],
+          "outputs": [
+            {
+              "item": "avera:ominous_powder",
+              "count": 1
+            }
+          ],
+          "energy_unit": "FE",
+          "energy_per_tick": 48,
+          "duration_ticks": 120,
+          "fluid_input": "200 mB mhera:sodium_hydroxide",
+          "fluid_output": "200 mB minecraft:water",
+          "progress_style": "arrow"
         }
       ]
     },

@@ -1,0 +1,87 @@
+{
+  "id": "radiant_tools",
+  "category": "equipment",
+  "order": 21,
+  "title": "Radiant copper sword and tools",
+  "summary": "Upgrade netherite weapons and tools to attack faster without changing their base damage.",
+  "icon": "avera:radiant_copper_sword",
+  "tags": [
+    "Radiant Copper Sword",
+    "Radiant Copper Pickaxe",
+    "Radiant Copper Axe",
+    "Radiant Copper Shovel",
+    "Radiant Copper Hoe",
+    "Radiant Copper Spear",
+    "Attack speed",
+    "Sword wave"
+  ],
+  "item_bindings": [
+    "avera:radiant_copper_sword",
+    "avera:radiant_copper_pickaxe",
+    "avera:radiant_copper_axe",
+    "avera:radiant_copper_shovel",
+    "avera:radiant_copper_hoe",
+    "avera:radiant_copper_spear"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Upgrades and durability",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use one §<link;avera:radiant_copper#ingot;Radiant Copper Ingot> at a §<link;avera:radiant_gear#overview;smithing table> to upgrade a netherite sword or tool. The sword and all four tools have 3,048 durability and 24 enchantability. The tools have a mining speed of 12 and harvest the same blocks as netherite tools."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Main hand",
+            "Attacks per second"
+          ],
+          "rows": [
+            [
+              "Radiant Copper Sword",
+              "2.0"
+            ],
+            [
+              "Radiant Copper Pickaxe",
+              "1.5"
+            ],
+            [
+              "Radiant Copper Axe",
+              "1.3"
+            ],
+            [
+              "Radiant Copper Shovel",
+              "1.3"
+            ],
+            [
+              "Radiant Copper Hoe",
+              "4.4"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spear",
+      "title": "Radiant Copper Spear",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In 26.1.2 and 26.2 a netherite spear also takes one ingot. A §<link;avera:radiant_gear#special;trident> takes three."
+        }
+      ]
+    },
+    {
+      "id": "waves",
+      "title": "Sword waves in Advera Combat Expansion",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "With Epic Fight and Advera Combat Expansion installed, basic swings of a Radiant Copper Sword can launch a wave that travels up to 12 blocks and deals 4 magic damage. Equip Prism Cut and sneak during a grounded basic attack to bounce the wave off a wall once."
+        }
+      ]
+    }
+  ]
+}

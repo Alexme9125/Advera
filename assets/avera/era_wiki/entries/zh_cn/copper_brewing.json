@@ -18,7 +18,7 @@
   "sections": [
     {
       "id": "overview",
-      "title": "防御药水",
+      "title": "用曜铜粉酿制防御药水",
       "blocks": [
         {
           "type": "paragraph",
@@ -33,6 +33,37 @@
         {
           "type": "paragraph",
           "text": "向普通化学反应池注入 200 mB 氢氧化钠溶液，放入曜铜粉、有机毒性粉末和发酵蛛眼各 1 份，得到 1 份不祥粉末和 200 mB 水。将不祥粉末加入粗制的药水，酿出带有不祥之兆 I 的不祥药水。"
+        },
+        {
+          "type": "machine_recipe",
+          "machine": "mhera:chemical_reaction_pool",
+          "machine_name": "化学反应池",
+          "inputs": [
+            {
+              "item": "avera:radiant_copper_dust",
+              "count": 1
+            },
+            {
+              "item": "mhera:organic_toxic_powder",
+              "count": 1
+            },
+            {
+              "item": "minecraft:fermented_spider_eye",
+              "count": 1
+            }
+          ],
+          "outputs": [
+            {
+              "item": "avera:ominous_powder",
+              "count": 1
+            }
+          ],
+          "energy_unit": "FE",
+          "energy_per_tick": 48,
+          "duration_ticks": 120,
+          "fluid_input": "200 mB mhera:sodium_hydroxide",
+          "fluid_output": "200 mB minecraft:water",
+          "progress_style": "arrow"
         }
       ]
     },

@@ -9,8 +9,8 @@
     "en_us": "Advera"
   },
   "subtitle": {
-    "zh_cn": "魔力流体、模具制造以及处决收割与武器淬火参考手册",
-    "en_us": "Reference manual for mana fluids, mold fabrication, execution harvesting, and weapon quenching"
+    "zh_cn": "魔力流体与工业生产、曜铜装备和首领重战",
+    "en_us": "Mana processing, radiant copper equipment and boss rematches"
   },
   "landing_entry": "avera:getting_started",
   "item_bindings": {
@@ -60,23 +60,23 @@
     "avera:radiant_copper_solution_cell": "avera:radiant_copper#overview",
     "avera:radiant_copper_solution_bucket": "avera:radiant_copper#overview",
     "avera:radiant_copper_ingot": "avera:radiant_copper#ingot",
-    "avera:radiant_copper_sword": "avera:radiant_gear#overview",
-    "avera:radiant_copper_pickaxe": "avera:radiant_gear#overview",
-    "avera:radiant_copper_axe": "avera:radiant_gear#overview",
-    "avera:radiant_copper_shovel": "avera:radiant_gear#overview",
-    "avera:radiant_copper_hoe": "avera:radiant_gear#overview",
-    "avera:radiant_copper_helmet": "avera:radiant_gear#overview",
-    "avera:radiant_copper_chestplate": "avera:radiant_gear#overview",
-    "avera:radiant_copper_leggings": "avera:radiant_gear#overview",
-    "avera:radiant_copper_boots": "avera:radiant_gear#overview",
+    "avera:radiant_copper_sword": "avera:radiant_tools#overview",
+    "avera:radiant_copper_pickaxe": "avera:radiant_tools#overview",
+    "avera:radiant_copper_axe": "avera:radiant_tools#overview",
+    "avera:radiant_copper_shovel": "avera:radiant_tools#overview",
+    "avera:radiant_copper_hoe": "avera:radiant_tools#overview",
+    "avera:radiant_copper_helmet": "avera:radiant_armor#overview",
+    "avera:radiant_copper_chestplate": "avera:radiant_armor#overview",
+    "avera:radiant_copper_leggings": "avera:radiant_armor#overview",
+    "avera:radiant_copper_boots": "avera:radiant_armor#overview",
     "avera:radiant_copper_bow": "avera:radiant_gear#ranged",
     "avera:radiant_copper_crossbow": "avera:radiant_gear#ranged",
     "avera:radiant_copper_shield": "avera:radiant_gear#special",
     "avera:radiant_copper_trident": "avera:radiant_gear#special",
-    "avera:radiant_copper_gloves": "avera:radiant_gear#overview",
-    "avera:radiant_copper_spear": "avera:radiant_gear#overview",
-    "avera:radiant_copper_horse_armor": "avera:radiant_gear#overview",
-    "avera:radiant_copper_nautilus_armor": "avera:radiant_gear#overview",
+    "avera:radiant_copper_gloves": "avera:radiant_armor#overview",
+    "avera:radiant_copper_spear": "avera:radiant_tools#overview",
+    "avera:radiant_copper_horse_armor": "avera:radiant_armor#overview",
+    "avera:radiant_copper_nautilus_armor": "avera:radiant_armor#overview",
     "avera:radiant_copper_dust": "avera:copper_brewing#overview",
     "avera:ominous_powder": "avera:copper_brewing#omen"
   }

@@ -1,0 +1,86 @@
+{
+  "id": "radiant_armor",
+  "category": "equipment",
+  "order": 22,
+  "title": "Radiant copper armor and gloves",
+  "summary": "Wearing a full suit inflicts Weakness on attackers for 5 seconds when they hurt you.",
+  "icon": "avera:radiant_copper_helmet",
+  "tags": [
+    "Radiant Copper Helmet",
+    "Radiant Copper Chestplate",
+    "Radiant Copper Leggings",
+    "Radiant Copper Boots",
+    "Radiant Copper Gloves",
+    "Radiant Copper Horse Armor",
+    "Radiant Copper Nautilus Armor",
+    "Weakness",
+    "The Aether"
+  ],
+  "item_bindings": [
+    "avera:radiant_copper_helmet",
+    "avera:radiant_copper_chestplate",
+    "avera:radiant_copper_leggings",
+    "avera:radiant_copper_boots",
+    "avera:radiant_copper_gloves",
+    "avera:radiant_copper_horse_armor",
+    "avera:radiant_copper_nautilus_armor"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Full set bonus",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Upgrade each piece of netherite armor with one §<link;avera:radiant_copper#ingot;Radiant Copper Ingot> at a §<link;avera:radiant_gear#overview;smithing table>. The upgrade increases durability and enchantability while keeping the same armor, toughness and knockback resistance."
+        },
+        {
+          "type": "item_showcase",
+          "title": "Required armor pieces",
+          "items": [
+            {
+              "item": "avera:radiant_copper_helmet",
+              "label": "Radiant Copper Helmet"
+            },
+            {
+              "item": "avera:radiant_copper_chestplate",
+              "label": "Radiant Copper Chestplate"
+            },
+            {
+              "item": "avera:radiant_copper_leggings",
+              "label": "Radiant Copper Leggings"
+            },
+            {
+              "item": "avera:radiant_copper_boots",
+              "label": "Radiant Copper Boots"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "With all four pieces equipped, an attacker that damages you receives Weakness I for 5 seconds. Gloves are optional."
+        }
+      ]
+    },
+    {
+      "id": "gloves",
+      "title": "The Aether's gloves",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If your version of The Aether includes Netherite Gloves, use one ingot to turn them into Radiant Copper Gloves. They have 3,048 durability and fit the same glove slot."
+        }
+      ]
+    },
+    {
+      "id": "mounts",
+      "title": "Mount armor",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In 26.1.2 and 26.2, upgrade netherite horse armor or netherite nautilus armor with one ingot to get Radiant Copper Horse Armor or Radiant Copper Nautilus Armor."
+        }
+      ]
+    }
+  ]
+}

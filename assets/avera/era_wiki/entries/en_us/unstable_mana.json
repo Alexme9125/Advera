@@ -3,7 +3,7 @@
   "category": "fluids",
   "order": 30,
   "title": "Unstable Mana Fluid",
-  "summary": "High-temperature mana fluid synthesized in the Chemical Reaction Pool from inorganic mana, organic mana, and lava for bombs and enchantment upgrades.",
+  "summary": "Combine inorganic and organic mana with lava to make Unstable Mana Fluid for bombs, enchantment upgrades and Radiant Copper Solution.",
   "icon": "avera:unstable_mana_cell",
   "tags": [
     "unstable mana",
@@ -77,7 +77,7 @@
         {
           "type": "machine_recipe",
           "machine": "mhera:chemical_reaction_pool",
-          "machine_name": "Chemical Reaction Pool: Unstable Mana Fluid (500 mB each to 1,000 mB)",
+          "machine_name": "Chemical Reaction Pool (Fluid Tank Expansion Upgrade)",
           "inputs": [
             {
               "item": "avera:inorganic_mana_cell",
@@ -95,12 +95,12 @@
           "outputs": [
             {
               "item": "avera:unstable_mana_cell",
-              "count": 2
+              "count": 1
             }
           ],
           "energy_per_tick": 64,
           "duration_ticks": 160,
-          "fluid_input": "500x3 mB",
+          "fluid_input": "500 mB each",
           "fluid_output": "1,000 mB",
           "progress_style": "arrow",
           "energy_unit": "FE"
@@ -116,7 +116,8 @@
           "items": [
             "Entities standing in Unstable Mana Fluid take 2.0 armor-bypassing magic damage (avera:unstable_mana_burn, with no knockback) every 20 ticks. Wearing a complete Hazmat or Nano suit halves this burn (1.0 per 20 ticks), and a complete Quantum suit (including compatible solar helmets) grants full immunity.",
             "The §<link;avera:mana_fluid_generator#overview;Mana Fluid Generator> rejects Unstable Mana Fluid and cannot burn it for FE.",
-            "It supplies the §<link;avera:mana_bomb_maker#overview;Mana Bomb Maker> (10 mB per bomb), the §<link;avera:mana_enchantment_upgrader#overview;Mana Enchantment Upgrader>, and Machinera's §<link;mhera:chemical_sprayer#overview;Chemical Sprayer>."
+            "It supplies the §<link;avera:mana_bomb_maker#overview;Mana Bomb Maker> (10 mB per bomb), the §<link;avera:mana_enchantment_upgrader#overview;Mana Enchantment Upgrader>, and Machinera's §<link;mhera:chemical_sprayer#overview;Chemical Sprayer>.",
+            "Each batch of §<link;avera:radiant_copper#overview;Radiant Copper Solution> uses 200 mB of Unstable Mana Fluid. One ingot takes two batches."
           ]
         }
       ]

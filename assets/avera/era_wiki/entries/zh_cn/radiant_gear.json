@@ -10,26 +10,18 @@
     "激流",
     "引雷",
     "无限",
-    "经验修补"
+    "经验修补",
+    "曜铜弓",
+    "曜铜弩",
+    "曜铜盾牌",
+    "曜铜三叉戟",
+    "锻造台"
   ],
   "item_bindings": [
-    "avera:radiant_copper_sword",
-    "avera:radiant_copper_pickaxe",
-    "avera:radiant_copper_axe",
-    "avera:radiant_copper_shovel",
-    "avera:radiant_copper_hoe",
-    "avera:radiant_copper_helmet",
-    "avera:radiant_copper_chestplate",
-    "avera:radiant_copper_leggings",
-    "avera:radiant_copper_boots",
     "avera:radiant_copper_bow",
     "avera:radiant_copper_crossbow",
     "avera:radiant_copper_shield",
-    "avera:radiant_copper_trident",
-    "avera:radiant_copper_gloves",
-    "avera:radiant_copper_spear",
-    "avera:radiant_copper_horse_armor",
-    "avera:radiant_copper_nautilus_armor"
+    "avera:radiant_copper_trident"
   ],
   "sections": [
     {
@@ -38,11 +30,14 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "在锻造台的装备槽放入下界合金装备，材料槽放入 1 枚§<link;avera:radiant_copper#ingot;曜铜锭>。有模板槽的版本请将该槽留空。升级后保留原有名称、附魔和磨损。天境的下界合金手套也能这样升级。"
+          "text": "把要升级的装备放入锻造台，材料槽放 1 枚§<link;avera:radiant_copper#ingot;曜铜锭>。三叉戟需要 3 枚。若有模板槽，请留空。升级后保留原有名称、附魔和磨损。"
         },
         {
-          "type": "paragraph",
-          "text": "曜铜装备保留下界合金的基础伤害和防护属性，耐久与附魔能力更高。工具挖掘更快，近战武器和工具的攻击间隔更短。穿齐头盔、胸甲、护腿和靴子后，攻击者会受到 5 秒虚弱 I。"
+          "type": "bullets",
+          "items": [
+            "下界合金制成的§<link;avera:radiant_tools#overview;近战武器与工具>和§<link;avera:radiant_armor#overview;盔甲>都能升级。安装天境后还可升级§<link;avera:radiant_armor#gloves;下界合金手套>。",
+            "§<link;avera:radiant_gear#ranged;弓和弩>以及§<link;avera:radiant_gear#special;盾牌和三叉戟>可直接用原版装备升级。"
+          ]
         },
         {
           "type": "paragraph",
@@ -56,13 +51,13 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "弓、弩各用 1 枚曜铜锭升级。箭矢命中后，按本次箭伤的 50% 追加法术伤害。两种武器都能在铁砧上同时附上无限和经验修补。无限只节省普通箭。"
+          "text": "曜铜弓有 1,152 点耐久，曜铜弩有 1,395 点。箭矢命中后，按实际造成的箭伤追加 50% 的法术伤害。两种武器都能在铁砧上同时附上无限和经验修补。无限只能节省普通箭。"
         }
       ]
     },
     {
       "id": "special",
-      "title": "盾牌与三叉戟",
+      "title": "曜铜盾牌与三叉戟",
       "blocks": [
         {
           "type": "paragraph",
@@ -70,7 +65,7 @@
         },
         {
           "type": "paragraph",
-          "text": "升级三叉戟时，在锻造台的材料槽里叠放 3 枚曜铜锭。升级后，激流在干燥的陆地上也能发动，引雷在晴天和有遮挡的地方都能生效。两种附魔仍需分别使用。"
+          "text": "在材料槽中叠放 3 枚曜铜锭，将三叉戟升级为耐久 1,000 的曜铜三叉戟。激流在干燥的陆地上也能发动。附有引雷的三叉戟击中实体或避雷针时，即使天晴或上方有遮挡也能召来闪电。两种附魔仍然互斥。"
         }
       ]
     }
