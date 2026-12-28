@@ -13,6 +13,11 @@ on:
         default: false
         type: boolean
 
+concurrency:
+  # Only supersede older automatic builds of this PR or main.
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ (github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/')) && github.run_id || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || (github.event_name == 'push' && github.ref == 'refs/heads/main') }}
+
 permissions:
   contents: read
 
@@ -22,8 +27,34 @@ env:
   MHERA_REF: 031102478655f3d129e9f80f0e6c223105c76c2e
 
 jobs:
+  audit:
+    name: Repository audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      docs: ${{ steps.changes.outputs.docs }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - run: python3 tools/ci/audit_jars.py --cleanroom-only
+      - name: Detect README and gallery changes only
+        id: changes
+        if: github.event_name == 'pull_request' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          # Compare the merged PR tree or the entire push. Missing base means full CI.
+          if git rev-parse --verify --quiet "$BASE^{commit}" >/dev/null &&
+             git diff --quiet --no-renames "$BASE" HEAD -- . ':(exclude)README.md' ':(exclude)README.en.md' ':(exclude)docs/gallery/**'; then
+            echo 'docs=true' >> "$GITHUB_OUTPUT"
+          fi
+
   assets-and-governance:
-    name: Assets, Cleanroom & Unit Tests
+    needs: audit
+    if: needs.audit.outputs.docs != 'true'
+    name: Assets and unit tests
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -55,18 +86,24 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v4
 
-      - name: Build pinned Era dependencies
-        uses: ./.github/actions/era-dependencies
+      - name: Check out only the Machinera resources used by the asset verifier
+        uses: actions/checkout@v4
         with:
-          machinera-ref: ${{ env.MHERA_REF }}
-          loader: neoforge
-          target: "1.21.1"
+          repository: Alexme9125/Machinera
+          ref: ${{ env.MHERA_REF }}
+          path: build/dependencies/Machinera
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /assets/mhera/lang/en_us.json
+            /assets/mhera/textures/items/cell/fluid_cell.png
+            /assets/mhera/textures/items/cell/fluid_cell_window.png
+            /assets/mhera/textures/items/bucket_contents/distilled_water.png
 
       - name: Verify textures, GUI coordinates, lang parity, Wikiera, and 5-target datagen
+        env:
+          AVERA_MHERA_REPO: ${{ github.workspace }}/build/dependencies/Machinera
         run: python3 assets-gen/verify_assets.py
-
-      - name: Run workspace cleanroom audit
-        run: python3 tools/ci/audit_jars.py --cleanroom-only
 
       - name: Run common build, import isolation, asset isolation, Spotless, and JUnit 5 tests
         run: |
@@ -81,6 +118,8 @@ jobs:
           path: src/test/build/test-results/
 
   forge:
+    needs: audit
+    if: needs.audit.outputs.docs != 'true'
     name: Forge ${{ matrix.target }}
     runs-on: ubuntu-latest
     timeout-minutes: 25
@@ -137,6 +176,8 @@ jobs:
           path: src/forge/${{ matrix.target }}/build/libs/avera-forge-${{ matrix.target }}-*.jar
 
   neoforge:
+    needs: audit
+    if: needs.audit.outputs.docs != 'true'
     name: NeoForge ${{ matrix.target }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
