@@ -290,7 +290,12 @@ def audit_jar(jar_path: Path, target: str) -> list[str]:
         if meta_path not in names:
             errors.append(f"[{target}] Missing {meta_path} in {jar_path.name}")
         else:
-            errors.extend(_audit_mods_toml(jar_path.name, meta_path, zf.read(meta_path).decode("utf-8"), is_forge))
+            meta_text = zf.read(meta_path).decode("utf-8")
+            icon_key = "iconFile" if target == "neoforge-26.2" or "-neoforge-26.2-" in jar_path.name else "logoFile"
+            icons = re.findall(r'(?m)^\s*(iconFile|logoFile)\s*=\s*"([^"]*)"', meta_text)
+            if icons != [(icon_key, "logo.png")]:
+                errors.append(f"[{target}] Expected {icon_key} for logo.png, found {icons}")
+            errors.extend(_audit_mods_toml(jar_path.name, meta_path, meta_text, is_forge))
 
         # Bilingual lang symmetry & Wikiera presence checks.
         en_lang = "assets/avera/lang/en_us.json"
